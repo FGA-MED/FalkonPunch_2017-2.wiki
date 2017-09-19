@@ -2,3 +2,10 @@
 
  # [2. Planejamento](https://github.com/FGA-MED/FalkoMed_2017-2/wiki/2.-Planejamento)
   * [2.1. Plano de Projeto](https://github.com/FGA-MED/FalkoMed_2017-2/wiki/2.1.-Plano-de-Projeto)
+
+# [3. Definição](https://github.com/FGA-MED/FalkoMed_2017-2/wiki/3.-Defini%C3%A7%C3%A3o)
+  * [3.1. Plano GQM](https://github.com/FGA-MED/FalkoMed_2017-2/wiki/3.1.-Plano-GQM)
+  * [3.2. Plano de Medição](https://github.com/FGA-MED/FalkoMed_2017-2/wiki/3.2.-Plano-de-Medi%C3%A7%C3%A3o)
+  * [3.3. Plano de Análise](https://github.com/FGA-MED/FalkoMed_2017-2/wiki/3.3.-Plano-de-An%C3%A1lise)
+
+# [Referências Bibliográficas](https://github.com/FGA-MED/FalkoMed_2017-2/wiki/Refer%C3%AAncias-Bibliogr%C3%A1ficas)
