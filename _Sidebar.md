@@ -8,4 +8,8 @@
   * [3.2. Plano de Medição](https://github.com/FGA-MED/FalkoMed_2017-2/wiki/3.2.-Plano-de-Medi%C3%A7%C3%A3o)
   * [3.3. Plano de Análise](https://github.com/FGA-MED/FalkoMed_2017-2/wiki/3.3.-Plano-de-An%C3%A1lise)
 
+# 4. Coleta de dados
+
+# 5. Interpretação de dados
+
 # [Referências Bibliográficas](https://github.com/FGA-MED/FalkoMed_2017-2/wiki/Refer%C3%AAncias-Bibliogr%C3%A1ficas)
