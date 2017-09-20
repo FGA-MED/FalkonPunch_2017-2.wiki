@@ -1,8 +1,8 @@
  # [1. Introdução](https://github.com/FGA-MED/FalkoMed_2017-2/wiki/1.-Introdu%C3%A7%C3%A3o)
   * [1.1. Lista de Abreviaturas e Siglas](https://github.com/FGA-MED/FalkonPunch_2017-2/wiki/1.-Introdu%C3%A7%C3%A3o#11-lista-de-abreviaturas-e-siglas)
   * [1.2. Contexto](https://github.com/FGA-MED/FalkonPunch_2017-2/wiki/1.-Introdu%C3%A7%C3%A3o#12-contexto)
-  * [1.3. Objetivos] (https://github.com/FGA-MED/FalkonPunch_2017-2/wiki/1.-Introdu%C3%A7%C3%A3o#13-objetivos)
-  * [1.4. Metodologia] (https://github.com/FGA-MED/FalkonPunch_2017-2/wiki/1.-Introdu%C3%A7%C3%A3o#14-metodologia)
+  * [1.3. Objetivos](https://github.com/FGA-MED/FalkonPunch_2017-2/wiki/1.-Introdu%C3%A7%C3%A3o#13-objetivos)
+  * [1.4. Metodologia](https://github.com/FGA-MED/FalkonPunch_2017-2/wiki/1.-Introdu%C3%A7%C3%A3o#14-metodologia)
  # [2. Planejamento](https://github.com/FGA-MED/FalkoMed_2017-2/wiki/2.-Planejamento)
   * [2.1. Plano de Projeto](https://github.com/FGA-MED/FalkoMed_2017-2/wiki/2.1.-Plano-de-Projeto)
 
